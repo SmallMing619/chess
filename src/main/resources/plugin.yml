@@ -1,0 +1,8 @@
+name: Xiangqi
+version: '2.0'
+main: xq.XiangqiPlugin
+api-version: '26.2'
+commands:
+  chess:
+    description: 象棋決鬥
+    usage: /chess <玩家> [局數] | queue | accept | deny | leave
